@@ -4,12 +4,43 @@ An NVDA add-on that brings [Ram Accessible Reader](https://ram-accessible-reader
 
 ## Commands
 
-| Gesture | Action |
-| --- | --- |
-| `NVDA+Shift+R` | Open Ram Accessible Reader in the default browser |
-| `NVDA+Shift+H` | Hear the latest headlines: the top stories from the Reader's own news service, shown in a browseable message — no browser needed |
+Every section of the Reader has its own shortcut. Section shortcuts open the Reader in the browser at that section; the headline, category and current affairs shortcuts read inside NVDA without a browser. Every gesture can be reassigned in NVDA's Input Gestures dialog, under the "Ram Accessible Reader" category. The NVDA Tools menu also has a "Ram Accessible Reader" submenu listing every section.
 
-Both gestures can be reassigned in NVDA's Input Gestures dialog, under the “Ram Accessible Reader” category. The open command is also on the NVDA Tools menu.
+| Shortcut | Opens |
+| --- | --- |
+| `NVDA+Shift+R` | Reader home |
+| `NVDA+Shift+H` | Latest headlines, read inside NVDA |
+| `NVDA+Shift+N` | News by category, read inside NVDA |
+| `NVDA+Shift+C` | Current affairs, read inside NVDA |
+| `NVDA+Shift+1` | NCERT Books |
+| `NVDA+Shift+2` | State Board Books |
+| `NVDA+Shift+3` | News |
+| `NVDA+Shift+4` | Great Books |
+| `NVDA+Shift+5` | Current Affairs section |
+| `NVDA+Shift+A` | Ram AI |
+| `NVDA+Shift+D` | Document Reader |
+| `NVDA+Shift+E` | Editorial |
+| `NVDA+Shift+F` | Search |
+| `NVDA+Shift+G` | GK |
+| `NVDA+Shift+I` | History |
+| `NVDA+Shift+J` | Government Acts |
+| `NVDA+Shift+K` | Knowledge Explorer |
+| `NVDA+Shift+L` | Tamil Literature |
+| `NVDA+Shift+M` | Maps |
+| `NVDA+Shift+O` | Indian Constitution |
+| `NVDA+Shift+P` | Practice Tests |
+| `NVDA+Shift+Q` | Thirukkural |
+| `NVDA+Shift+T` | Tables |
+| `NVDA+Shift+U` | Fundamentals of English |
+| `NVDA+Shift+V` | Religion Books |
+| `NVDA+Shift+W` | Exam Notifications |
+| `NVDA+Shift+X` | Competitive Exams |
+| `NVDA+Shift+Y` | Favorites |
+| `NVDA+Shift+Z` | Reading Calculator |
+
+## Settings
+
+In NVDA Settings, the "Ram Accessible Reader" page lets you choose the language for headlines and current affairs (English or Tamil) and how many headlines are shown (5, 10, 15 or 20).
 
 ## What is in the Reader
 
@@ -30,7 +61,7 @@ Both gestures can be reassigned in NVDA's Input Gestures dialog, under the “Ra
 
 ## Download the add-on
 
-https://ram-accessible-reader-ramsram902-4060.vercel.app/ramAccessibleReader-1.0.0.nvda-addon
+https://ram-accessible-reader-ramsram902-4060.vercel.app/ramAccessibleReader-1.2.0.nvda-addon
 
 ## Building
 
@@ -38,7 +69,7 @@ The installable package is a plain zip of the `addon/` folder, renamed to `.nvda
 
 ```sh
 cd addon
-zip -r ../ramAccessibleReader-1.0.0.nvda-addon manifest.ini globalPlugins doc
+zip -r ../ramAccessibleReader-1.2.0.nvda-addon manifest.ini globalPlugins doc
 ```
 
 ## Author and license
