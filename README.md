@@ -77,3 +77,5 @@ zip -r ../ramAccessibleReader-1.2.0.nvda-addon manifest.ini globalPlugins doc
 Ramar D, Computer Instructor, Karna Vidya Foundation — ramsram902@gmail.com
 
 Licensed under the GNU General Public License, version 2: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+Android app on PhonePe Appstore: https://www.phonepeappstore.com/apps/books-and-reference/ram-accessible-reader/com.ramaccessiblereader.app?page=details&id=com.ramaccessiblereader.app
