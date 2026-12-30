@@ -1,23 +1,23 @@
 # -*- coding: utf-8 -*-
 # Ram Accessible Reader — NVDA global plugin.
 #
-# Brings Ram Accessible Reader, a free reading app built for blind and
-# low-vision readers, one keystroke away from anywhere in Windows.
+# Brings Ram Accessible Reader, a free reading app for everyone, and visually
+# impaired people can also use it fully, one keystroke away from anywhere in Windows.
 # Every section of the Reader has its own shortcut, and the news
 # sections can also be read inside NVDA without opening a browser:
 #
 #   NVDA+Shift+R  Reader home          NVDA+Shift+H  Latest headlines
 #   NVDA+Shift+N  News by category     NVDA+Shift+C  Current affairs
 #   NVDA+Shift+1  NCERT Books          NVDA+Shift+2  State Board Books
-#   NVDA+Shift+3  News                 NVDA+Shift+4  Great Books
+#   NVDA+Shift+3  News                 NVDA+Shift+4  Government Orders
 #   NVDA+Shift+5  Current Affairs      NVDA+Shift+A  Ram AI
 #   NVDA+Shift+D  Document Reader      NVDA+Shift+E  Editorial
 #   NVDA+Shift+F  Search               NVDA+Shift+G  GK
 #   NVDA+Shift+I  History              NVDA+Shift+J  Government Acts
 #   NVDA+Shift+K  Knowledge Explorer   NVDA+Shift+L  Tamil Literature
-#   NVDA+Shift+M  Maps                 NVDA+Shift+O  Indian Constitution
+#   NVDA+Shift+S  Study Together      NVDA+Shift+O  Indian Constitution
 #   NVDA+Shift+P  Practice Tests       NVDA+Shift+Q  Thirukkural
-#   NVDA+Shift+T  Tables               NVDA+Shift+U  Fundamentals of English
+#   NVDA+Shift+T  Tables               NVDA+Shift+B  Document Scanner    
 #   NVDA+Shift+V  Religion Books       NVDA+Shift+W  Exam Notifications
 #   NVDA+Shift+X  Competitive Exams    NVDA+Shift+Y  Favorites
 #   NVDA+Shift+Z  Reading Calculator
@@ -51,7 +51,7 @@ from scriptHandler import script
 addonHandler.initTranslation()
 
 READER_URL = "https://ram-accessible-reader-ramsram902-4060.vercel.app/"
-USER_AGENT = "RamAccessibleReader-NVDA-Addon/1.2"
+USER_AGENT = "RamAccessibleReader-NVDA-Addon/1.3"
 CA_ORDER = ["tamilnadu", "india", "world", "technology"]
 
 # The Reader's 24 news categories: (id, English label, Tamil label).
@@ -89,23 +89,23 @@ SECTIONS = [
 	("ncert", "NCERT Books", "kb:NVDA+shift+1"),
 	("state", "State Board Books", "kb:NVDA+shift+2"),
 	("news", "News", "kb:NVDA+shift+3"),
-	("greatbooks", "Great Books", "kb:NVDA+shift+4"),
+	("go", "Government Orders", "kb:NVDA+shift+4"),
 	("ca", "Current Affairs", "kb:NVDA+shift+5"),
 	("ramai", "Ram AI", "kb:NVDA+shift+a"),
 	("dr", "Document Reader", "kb:NVDA+shift+d"),
-	("editorial", "Editorial", "kb:NVDA+shift+e"),
+	("editorial", "E-News", "kb:NVDA+shift+e"),
 	("search", "Search", "kb:NVDA+shift+f"),
 	("gk", "GK", "kb:NVDA+shift+g"),
 	("history", "History", "kb:NVDA+shift+i"),
 	("govt", "Government Acts", "kb:NVDA+shift+j"),
 	("knowledge", "Knowledge Explorer", "kb:NVDA+shift+k"),
 	("tamilit", "Tamil Literature", "kb:NVDA+shift+l"),
-	("maps", "Maps", "kb:NVDA+shift+m"),
+	("studytogether", "Study Together", "kb:NVDA+shift+s"),
 	("const", "Indian Constitution", "kb:NVDA+shift+o"),
 	("practice", "Practice Tests", "kb:NVDA+shift+p"),
 	("kural", "Thirukkural", "kb:NVDA+shift+q"),
 	("tables", "Tables", "kb:NVDA+shift+t"),
-	("fundamentals", "Fundamentals of English", "kb:NVDA+shift+u"),
+	("docscanner", "Document Scanner", "kb:NVDA+shift+b"),
 	("religion", "Religion Books", "kb:NVDA+shift+v"),
 	("examnotify", "Exam Notifications", "kb:NVDA+shift+w"),
 	("exams", "Competitive Exams", "kb:NVDA+shift+x"),
